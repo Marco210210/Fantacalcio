@@ -1,7 +1,7 @@
 {
   "version": 1,
   "season": "2026/27",
-  "generated_at": "2026-12-05T15:40:41.132854+00:00",
+  "generated_at": "2026-12-06T15:42:27.603039+00:00",
   "provider": "Fantacalcio.it · elenco ufficiale",
   "lookback_days": 10,
   "players": {
@@ -22,23 +22,6 @@
       ],
       "promoted": false
     },
-    "4371": {
-      "player_id": 4371,
-      "name": "Raspadori",
-      "team": "Atalanta",
-      "status": "out",
-      "availability": 0.1,
-      "starter": 0.5,
-      "impact_percent": -24.0,
-      "multiplier": 0.76,
-      "confidence": 0.9,
-      "headline": "Raspadori: indisponibilità da valutare nell'asta",
-      "summary": "l'attaccante fuori a fine novembre contro il Lecce per una elongazione al bicipite femorale destro e punta a tornare convocabile dalla seconda metà di dicembre.",
-      "sources": [
-        "https://www.fantacalcio.it/serie-a/indisponibili"
-      ],
-      "promoted": false
-    },
     "4431": {
       "player_id": 4431,
       "name": "Carnesecchi",
@@ -51,6 +34,23 @@
       "confidence": 0.9,
       "headline": "Carnesecchi: indisponibilità da valutare nell'asta",
       "summary": "il portiere KO per un lesione del menisco mediale del ginocchio sinistro dalla sfida del 22 novembre contro l'Inter. Recuperabile da inizio gennaio.",
+      "sources": [
+        "https://www.fantacalcio.it/serie-a/indisponibili"
+      ],
+      "promoted": false
+    },
+    "4371": {
+      "player_id": 4371,
+      "name": "Raspadori",
+      "team": "Atalanta",
+      "status": "out",
+      "availability": 0.1,
+      "starter": 0.5,
+      "impact_percent": -24.0,
+      "multiplier": 0.76,
+      "confidence": 0.9,
+      "headline": "Raspadori: indisponibilità da valutare nell'asta",
+      "summary": "l'attaccante fuori a fine novembre contro il Lecce per una elongazione al bicipite femorale destro e punta a tornare convocabile dalla seconda metà di dicembre.",
       "sources": [
         "https://www.fantacalcio.it/serie-a/indisponibili"
       ],
@@ -158,6 +158,23 @@
       ],
       "promoted": false
     },
+    "7532": {
+      "player_id": 7532,
+      "name": "Kofler",
+      "team": "Cagliari",
+      "status": "monitor",
+      "availability": 0.55,
+      "starter": 0.5,
+      "impact_percent": -2.0,
+      "multiplier": 0.98,
+      "confidence": 0.9,
+      "headline": "Kofler: indisponibilità da valutare nell'asta",
+      "summary": "il difensore si è fermato il 30 novembre contro il Milan a causa di unnsovraccarico post-traumatico al ginocchio destro. Da sabato lavoro parziale col gruppo, convocabile nella 15a giornata di campionato.",
+      "sources": [
+        "https://www.fantacalcio.it/serie-a/indisponibili"
+      ],
+      "promoted": false
+    },
     "4210": {
       "player_id": 4210,
       "name": "Mina",
@@ -226,6 +243,23 @@
       ],
       "promoted": false
     },
+    "5603": {
+      "player_id": 5603,
+      "name": "Pongracic",
+      "team": "Fiorentina",
+      "status": "out",
+      "availability": 0.1,
+      "starter": 0.5,
+      "impact_percent": -24.0,
+      "multiplier": 0.76,
+      "confidence": 0.9,
+      "headline": "Pongracic: indisponibilità da valutare nell'asta",
+      "summary": "il difensore il 15 ottobre contro l'Inter ha rimediato una lesione mio-fasciale a carico del capo lungo del bicipite femorale della coscia destra, rientro dalla seconda metà di dicembre.",
+      "sources": [
+        "https://www.fantacalcio.it/serie-a/indisponibili"
+      ],
+      "promoted": false
+    },
     "7410": {
       "player_id": 7410,
       "name": "Viery",
@@ -255,23 +289,6 @@
       "confidence": 0.9,
       "headline": "Parisi: indisponibilità da valutare nell'asta",
       "summary": "il cursore di fascia della Viola sta ultimando l'iter di recupero dall'infortunio al legamento crociato al ginocchio, punta a tornare convocabile dalla seconda metà di dicembre.",
-      "sources": [
-        "https://www.fantacalcio.it/serie-a/indisponibili"
-      ],
-      "promoted": false
-    },
-    "5603": {
-      "player_id": 5603,
-      "name": "Pongracic",
-      "team": "Fiorentina",
-      "status": "out",
-      "availability": 0.1,
-      "starter": 0.5,
-      "impact_percent": -24.0,
-      "multiplier": 0.76,
-      "confidence": 0.9,
-      "headline": "Pongracic: indisponibilità da valutare nell'asta",
-      "summary": "il difensore il 15 ottobre contro l'Inter ha rimediato una lesione mio-fasciale a carico del capo lungo del bicipite femorale della coscia destra, rientro dalla seconda metà di dicembre.",
       "sources": [
         "https://www.fantacalcio.it/serie-a/indisponibili"
       ],
@@ -345,23 +362,6 @@
       ],
       "promoted": false
     },
-    "2194": {
-      "player_id": 2194,
-      "name": "Calhanoglu",
-      "team": "Inter",
-      "status": "out",
-      "availability": 0.1,
-      "starter": 0.5,
-      "impact_percent": -24.0,
-      "multiplier": 0.76,
-      "confidence": 0.9,
-      "headline": "Calhanoglu: indisponibilità da valutare nell'asta",
-      "summary": "il turco il 22 novembre a Bergamo ha ravvisato un risentimento muscolare ai flessori della coscia destra, rientro in campo dalla seconda metà di dicembre.",
-      "sources": [
-        "https://www.fantacalcio.it/serie-a/indisponibili"
-      ],
-      "promoted": false
-    },
     "2120": {
       "player_id": 2120,
       "name": "Bastoni",
@@ -396,6 +396,23 @@
       ],
       "promoted": false
     },
+    "2194": {
+      "player_id": 2194,
+      "name": "Calhanoglu",
+      "team": "Inter",
+      "status": "out",
+      "availability": 0.1,
+      "starter": 0.5,
+      "impact_percent": -24.0,
+      "multiplier": 0.76,
+      "confidence": 0.9,
+      "headline": "Calhanoglu: indisponibilità da valutare nell'asta",
+      "summary": "il turco il 22 novembre a Bergamo ha ravvisato un risentimento muscolare ai flessori della coscia destra, rientro in campo dalla seconda metà di dicembre.",
+      "sources": [
+        "https://www.fantacalcio.it/serie-a/indisponibili"
+      ],
+      "promoted": false
+    },
     "6039": {
       "player_id": 6039,
       "name": "Cabal",
@@ -408,57 +425,6 @@
       "confidence": 0.9,
       "headline": "Cabal: indisponibilità da valutare nell'asta",
       "summary": "Il difensore KO il 3 dicembre in Coppa Italia vittima di una disinserzione parziale del tendine del muscolo lungo adduttore. Assente in campionato domenica contro l'Udinese, verrà operato nei prossimi giorni e verranno poi valutati i tempi di recupero.",
-      "sources": [
-        "https://www.fantacalcio.it/serie-a/indisponibili"
-      ],
-      "promoted": false
-    },
-    "827": {
-      "player_id": 827,
-      "name": "Locatelli",
-      "team": "Juventus",
-      "status": "monitor",
-      "availability": 0.55,
-      "starter": 0.5,
-      "impact_percent": -2.0,
-      "multiplier": 0.98,
-      "confidence": 0.9,
-      "headline": "Locatelli: indisponibilità da valutare nell'asta",
-      "summary": "il metronomo del centrocampo bianconero ha rimediato la rottura del menisco esterno del ginocchio. Verrà operato a Lione a stretto giro. Lungo stop e possibilità di rivederlo in campo da febbraio.",
-      "sources": [
-        "https://www.fantacalcio.it/serie-a/indisponibili"
-      ],
-      "promoted": false
-    },
-    "5562": {
-      "player_id": 5562,
-      "name": "Thuram K.",
-      "team": "Juventus",
-      "status": "out",
-      "availability": 0.05,
-      "starter": 0.5,
-      "impact_percent": -30.0,
-      "multiplier": 0.7,
-      "confidence": 0.9,
-      "headline": "Thuram K.: indisponibilità da valutare nell'asta",
-      "summary": "il centrocampista condizionato da una sindrome femoro-rotulea e, dopo un consulto medico a fine agosto, è stato sottoposto il 3 settembre a operazione chirurgica. Lungo stop, ipotizziamo un rientro da metà gennaio.",
-      "sources": [
-        "https://www.fantacalcio.it/serie-a/indisponibili"
-      ],
-      "promoted": false
-    },
-    "6434": {
-      "player_id": 6434,
-      "name": "Yildiz",
-      "team": "Juventus",
-      "status": "out",
-      "availability": 0.1,
-      "starter": 0.5,
-      "impact_percent": -24.0,
-      "multiplier": 0.76,
-      "confidence": 0.9,
-      "headline": "Yildiz: indisponibilità da valutare nell'asta",
-      "summary": "l'attaccante turco, dopo la gara di Frosinone (23 agosto), ha lamentato un problema al piede. Operato il 31 agosto di osteosintesi della frattura della base del V metatarso del piede sinistro, sta ora riprendendo il lavoro sul campo d'allenamento. Rientro possibile tra i convocati dalla seconda metà di dicembre.",
       "sources": [
         "https://www.fantacalcio.it/serie-a/indisponibili"
       ],
@@ -481,52 +447,52 @@
       ],
       "promoted": false
     },
-    "2188": {
-      "player_id": 2188,
-      "name": "Marusic",
-      "team": "Lazio",
-      "status": "out",
-      "availability": 0.05,
-      "starter": 0.5,
-      "impact_percent": -30.0,
-      "multiplier": 0.7,
-      "confidence": 0.9,
-      "headline": "Marusic: indisponibilità da valutare nell'asta",
-      "summary": "Il montenegrino frenato ancora da un fastidio muscolare alla gamba, ipotizziamo un rientro tra i convocati dall'inizio di gennaio.",
-      "sources": [
-        "https://www.fantacalcio.it/serie-a/indisponibili"
-      ],
-      "promoted": false
-    },
-    "7580": {
-      "player_id": 7580,
-      "name": "Sutalo J.",
-      "team": "Lazio",
+    "6434": {
+      "player_id": 6434,
+      "name": "Yildiz",
+      "team": "Juventus",
       "status": "out",
       "availability": 0.1,
       "starter": 0.5,
       "impact_percent": -24.0,
       "multiplier": 0.76,
       "confidence": 0.9,
-      "headline": "Sutalo J.: indisponibilità da valutare nell'asta",
-      "summary": "il difensore KO l'8 novembre a Napoli vittima di una lesione muscolare di secondo grado al flessore della gamba. Recuperabile dalla fine di dicembre.",
+      "headline": "Yildiz: indisponibilità da valutare nell'asta",
+      "summary": "l'attaccante turco, dopo la gara di Frosinone (23 agosto), ha lamentato un problema al piede. Operato il 31 agosto di osteosintesi della frattura della base del V metatarso del piede sinistro, sta ora riprendendo il lavoro sul campo d'allenamento. Rientro possibile tra i convocati dalla seconda metà di dicembre.",
       "sources": [
         "https://www.fantacalcio.it/serie-a/indisponibili"
       ],
       "promoted": false
     },
-    "7314": {
-      "player_id": 7314,
-      "name": "Taylor K.",
-      "team": "Lazio",
+    "5562": {
+      "player_id": 5562,
+      "name": "Thuram K.",
+      "team": "Juventus",
+      "status": "out",
+      "availability": 0.05,
+      "starter": 0.5,
+      "impact_percent": -30.0,
+      "multiplier": 0.7,
+      "confidence": 0.9,
+      "headline": "Thuram K.: indisponibilità da valutare nell'asta",
+      "summary": "il centrocampista condizionato da una sindrome femoro-rotulea e, dopo un consulto medico a fine agosto, è stato sottoposto il 3 settembre a operazione chirurgica. Lungo stop, ipotizziamo un rientro da metà gennaio.",
+      "sources": [
+        "https://www.fantacalcio.it/serie-a/indisponibili"
+      ],
+      "promoted": false
+    },
+    "827": {
+      "player_id": 827,
+      "name": "Locatelli",
+      "team": "Juventus",
       "status": "monitor",
       "availability": 0.55,
       "starter": 0.5,
       "impact_percent": -2.0,
       "multiplier": 0.98,
       "confidence": 0.9,
-      "headline": "Taylor K.: indisponibilità da valutare nell'asta",
-      "summary": "Il centrocampista il 25 novembre non ha terminato l'allenamento a causa di un edema muscolare alla gamba che lo ha poi escluso contro Torino e anche Atalanta. Recuperabile nel derby della 15a giornata di campionato.",
+      "headline": "Locatelli: indisponibilità da valutare nell'asta",
+      "summary": "il metronomo del centrocampo bianconero ha rimediato la rottura del menisco esterno del ginocchio. Verrà operato a Lione a stretto giro. Lungo stop e possibilità di rivederlo in campo da febbraio.",
       "sources": [
         "https://www.fantacalcio.it/serie-a/indisponibili"
       ],
@@ -549,18 +515,69 @@
       ],
       "promoted": false
     },
-    "7318": {
-      "player_id": 7318,
-      "name": "Gandelman",
-      "team": "Lecce",
-      "status": "doubt",
-      "availability": 0.4,
+    "2188": {
+      "player_id": 2188,
+      "name": "Marusic",
+      "team": "Lazio",
+      "status": "out",
+      "availability": 0.05,
       "starter": 0.5,
-      "impact_percent": -3.0,
-      "multiplier": 0.97,
+      "impact_percent": -30.0,
+      "multiplier": 0.7,
       "confidence": 0.9,
-      "headline": "Gandelman: indisponibilità da valutare nell'asta",
-      "summary": "Lavoro a parte in settimana a Martignano per il centrocampista a causa di un fastidioso mal di schiena, assente sabato a Napoli. Da valutare in vista della 15a giornata di campionato.",
+      "headline": "Marusic: indisponibilità da valutare nell'asta",
+      "summary": "Il montenegrino frenato ancora da un fastidio muscolare alla gamba, ipotizziamo un rientro tra i convocati dall'inizio di gennaio.",
+      "sources": [
+        "https://www.fantacalcio.it/serie-a/indisponibili"
+      ],
+      "promoted": false
+    },
+    "7314": {
+      "player_id": 7314,
+      "name": "Taylor K.",
+      "team": "Lazio",
+      "status": "monitor",
+      "availability": 0.55,
+      "starter": 0.5,
+      "impact_percent": -2.0,
+      "multiplier": 0.98,
+      "confidence": 0.9,
+      "headline": "Taylor K.: indisponibilità da valutare nell'asta",
+      "summary": "Il centrocampista il 25 novembre non ha terminato l'allenamento a causa di un edema muscolare alla gamba che lo ha poi escluso contro Torino e anche Atalanta. Recuperabile nel derby della 15a giornata di campionato.",
+      "sources": [
+        "https://www.fantacalcio.it/serie-a/indisponibili"
+      ],
+      "promoted": false
+    },
+    "7580": {
+      "player_id": 7580,
+      "name": "Sutalo J.",
+      "team": "Lazio",
+      "status": "out",
+      "availability": 0.1,
+      "starter": 0.5,
+      "impact_percent": -24.0,
+      "multiplier": 0.76,
+      "confidence": 0.9,
+      "headline": "Sutalo J.: indisponibilità da valutare nell'asta",
+      "summary": "il difensore KO l'8 novembre a Napoli vittima di una lesione muscolare di secondo grado al flessore della gamba. Recuperabile dalla fine di dicembre.",
+      "sources": [
+        "https://www.fantacalcio.it/serie-a/indisponibili"
+      ],
+      "promoted": false
+    },
+    "6549": {
+      "player_id": 6549,
+      "name": "Pierotti",
+      "team": "Lecce",
+      "status": "out",
+      "availability": 0.05,
+      "starter": 0.5,
+      "impact_percent": -30.0,
+      "multiplier": 0.7,
+      "confidence": 0.9,
+      "headline": "Pierotti: indisponibilità da valutare nell'asta",
+      "summary": "l'ala offensiva dei salentini ferma ai box per la frattura composta del malleolo mediale della caviglia destra rimediata nella seconda metà di ottobre, poi operato a inizio novembre. Lungo stop, ipotizziamo un rientro in campo da gennaio.",
       "sources": [
         "https://www.fantacalcio.it/serie-a/indisponibili"
       ],
@@ -583,18 +600,18 @@
       ],
       "promoted": false
     },
-    "6549": {
-      "player_id": 6549,
-      "name": "Pierotti",
+    "7318": {
+      "player_id": 7318,
+      "name": "Gandelman",
       "team": "Lecce",
-      "status": "out",
-      "availability": 0.05,
+      "status": "doubt",
+      "availability": 0.4,
       "starter": 0.5,
-      "impact_percent": -30.0,
-      "multiplier": 0.7,
+      "impact_percent": -3.0,
+      "multiplier": 0.97,
       "confidence": 0.9,
-      "headline": "Pierotti: indisponibilità da valutare nell'asta",
-      "summary": "l'ala offensiva dei salentini ferma ai box per la frattura composta del malleolo mediale della caviglia destra rimediata nella seconda metà di ottobre, poi operato a inizio novembre. Lungo stop, ipotizziamo un rientro in campo da gennaio.",
+      "headline": "Gandelman: indisponibilità da valutare nell'asta",
+      "summary": "Lavoro a parte in settimana a Martignano per il centrocampista a causa di un fastidioso mal di schiena, assente sabato a Napoli. Da valutare in vista della 15a giornata di campionato.",
       "sources": [
         "https://www.fantacalcio.it/serie-a/indisponibili"
       ],
@@ -1002,7 +1019,7 @@
       "multiplier": 0.76,
       "confidence": 0.9,
       "headline": "Rodriguez R.: indisponibilità da valutare nell'asta",
-      "summary": "Il difensore svizzero in recupero da una lesione tendinea di basso grado ai muscoli flessori della coscia sinistra, rientro possibile dall'inizio di dicembre. Da valutare per domenica a Genova.",
+      "summary": "Il difensore svizzero in recupero da una lesione tendinea di basso grado ai muscoli flessori della coscia sinistra, rientro possibile dalla metà di dicembre.",
       "sources": [
         "https://www.fantacalcio.it/serie-a/indisponibili"
       ],
@@ -1020,23 +1037,6 @@
       "confidence": 0.9,
       "headline": "Cacciamani: indisponibilità da valutare nell'asta",
       "summary": "l'ala dei granata KO il 28 novembre contro la Lazio vittima di un'elongazione al bicipite femorale della coscia sinistra. Assente di certo domenica a Genova contro il Grifone, da valutare convocazione dalla metà di dicembre.",
-      "sources": [
-        "https://www.fantacalcio.it/serie-a/indisponibili"
-      ],
-      "promoted": false
-    },
-    "5010": {
-      "player_id": 5010,
-      "name": "Ismajli",
-      "team": "Torino",
-      "status": "out",
-      "availability": 0.1,
-      "starter": 0.5,
-      "impact_percent": -24.0,
-      "multiplier": 0.76,
-      "confidence": 0.9,
-      "headline": "Ismajli: indisponibilità da valutare nell'asta",
-      "summary": "il difensore ai box per una distrazione di basso grado agli adduttori della coscia sinistra, tentativo di rientro dalla seconda metà di dicembre.",
       "sources": [
         "https://www.fantacalcio.it/serie-a/indisponibili"
       ],
