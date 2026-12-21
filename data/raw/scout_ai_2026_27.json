@@ -1,7 +1,7 @@
 {
   "version": 1,
   "season": "2026/27",
-  "generated_at": "2026-12-20T12:23:27.401928+00:00",
+  "generated_at": "2026-12-21T15:29:32.536913+00:00",
   "provider": "Fantacalcio.it · elenco ufficiale",
   "lookback_days": 10,
   "players": {
@@ -10,13 +10,13 @@
       "name": "Hien",
       "team": "Atalanta",
       "status": "out",
-      "availability": 0.1,
+      "availability": 0.05,
       "starter": 0.5,
-      "impact_percent": -24.0,
-      "multiplier": 0.76,
+      "impact_percent": -30.0,
+      "multiplier": 0.7,
       "confidence": 0.9,
       "headline": "Hien: indisponibilità da valutare nell'asta",
-      "summary": "il difensore operato a fine giugno per una lesione del tendine prossimale del muscolo semimembranoso della coscia sinistra, in recupero e pronto a tornare in campo dalla fine di dicembre.",
+      "summary": "il difensore operato a fine giugno per una lesione del tendine prossimale del muscolo semimembranoso della coscia sinistra, in recupero e pronto a tornare in campo dall'inizio di gennaio.",
       "sources": [
         "https://www.fantacalcio.it/serie-a/indisponibili"
       ],
@@ -33,24 +33,7 @@
       "multiplier": 0.7,
       "confidence": 0.9,
       "headline": "Carnesecchi: indisponibilità da valutare nell'asta",
-      "summary": "il portiere KO per un lesione del menisco mediale del ginocchio sinistro dalla sfida del 22 novembre contro l'Inter. Recuperabile da inizio gennaio.",
-      "sources": [
-        "https://www.fantacalcio.it/serie-a/indisponibili"
-      ],
-      "promoted": false
-    },
-    "5858": {
-      "player_id": 5858,
-      "name": "Ferguson",
-      "team": "Bologna",
-      "status": "monitor",
-      "availability": 0.55,
-      "starter": 0.5,
-      "impact_percent": -2.0,
-      "multiplier": 0.98,
-      "confidence": 0.9,
-      "headline": "Ferguson: indisponibilità da valutare nell'asta",
-      "summary": "il centrocampista fermo da metà dicembre per una lesione di secondo grado al retto femorale destro, recuperabile dall'inizio di febbraio.",
+      "summary": "il portiere KO per un lesione del menisco mediale del ginocchio sinistro dalla sfida del 22 novembre contro l'Inter. Recuperabile da metà gennaio.",
       "sources": [
         "https://www.fantacalcio.it/serie-a/indisponibili"
       ],
@@ -73,18 +56,35 @@
       ],
       "promoted": false
     },
+    "5858": {
+      "player_id": 5858,
+      "name": "Ferguson",
+      "team": "Bologna",
+      "status": "monitor",
+      "availability": 0.55,
+      "starter": 0.5,
+      "impact_percent": -2.0,
+      "multiplier": 0.98,
+      "confidence": 0.9,
+      "headline": "Ferguson: indisponibilità da valutare nell'asta",
+      "summary": "il centrocampista fermo da metà dicembre per una lesione di secondo grado al retto femorale destro, recuperabile dall'inizio di febbraio.",
+      "sources": [
+        "https://www.fantacalcio.it/serie-a/indisponibili"
+      ],
+      "promoted": false
+    },
     "7627": {
       "player_id": 7627,
       "name": "Enem",
       "team": "Bologna",
-      "status": "doubt",
-      "availability": 0.4,
+      "status": "out",
+      "availability": 0.05,
       "starter": 0.5,
-      "impact_percent": -3.0,
-      "multiplier": 0.97,
+      "impact_percent": -30.0,
+      "multiplier": 0.7,
       "confidence": 0.9,
       "headline": "Enem: indisponibilità da valutare nell'asta",
-      "summary": "Lavoro a parte negli ultimi giorni per l'attaccante a causa di un problema al tendine d'Achille. Out nelle precedenti sette gare di campionato, forfait anche per domenica a Firenze. Da valutare rientro tra i convocati in vista della 17a giornata.",
+      "summary": "fuori dalla seconda metà di ottobre a causa di un problema al tendine d'Achille, ipotizziamo un rientro tra i convocati dell'attaccante dalla metà di gennaio.",
       "sources": [
         "https://www.fantacalcio.it/serie-a/indisponibili"
       ],
@@ -94,31 +94,14 @@
       "player_id": 6675,
       "name": "Dovbyk",
       "team": "Bologna",
-      "status": "doubt",
-      "availability": 0.4,
+      "status": "out",
+      "availability": 0.05,
       "starter": 0.5,
-      "impact_percent": -3.0,
-      "multiplier": 0.97,
+      "impact_percent": -30.0,
+      "multiplier": 0.7,
       "confidence": 0.9,
       "headline": "Dovbyk: indisponibilità da valutare nell'asta",
-      "summary": "l'attaccante non al meglio per noie muscolari e non convocato per domenica a Firenze. Da valutare in vista della 17a giornata di campionato.",
-      "sources": [
-        "https://www.fantacalcio.it/serie-a/indisponibili"
-      ],
-      "promoted": false
-    },
-    "2167": {
-      "player_id": 2167,
-      "name": "Orsolini",
-      "team": "Bologna",
-      "status": "out",
-      "availability": 0.1,
-      "starter": 0.5,
-      "impact_percent": -24.0,
-      "multiplier": 0.76,
-      "confidence": 0.9,
-      "headline": "Orsolini: indisponibilità da valutare nell'asta",
-      "summary": "Il centrocampista offensivo dei rossoblù il 15 dicembre in Coppa Italia ha rimediato una forte contusione all'emitorace sinistro e salterà la trasferta di domenica contro la Fiorentina in campionato. Da valutare in vista della 17a giornata.",
+      "summary": "l'attaccante non al meglio per noie muscolari e non convocato nel turno precedente a Firenze. A rischio la sua convocazione anche nella 17a giornata di campionato contro la Juventus (3 gennaio).",
       "sources": [
         "https://www.fantacalcio.it/serie-a/indisponibili"
       ],
@@ -141,6 +124,23 @@
       ],
       "promoted": false
     },
+    "4210": {
+      "player_id": 4210,
+      "name": "Mina",
+      "team": "Cagliari",
+      "status": "out",
+      "availability": 0.1,
+      "starter": 0.5,
+      "impact_percent": -24.0,
+      "multiplier": 0.76,
+      "confidence": 0.9,
+      "headline": "Mina: indisponibilità da valutare nell'asta",
+      "summary": "il colombiano KO il 20 dicembre a Torino contro i granata per un risentimento muscolare alla gamba destra che andrà valutato nei prossimi giorni.",
+      "sources": [
+        "https://www.fantacalcio.it/serie-a/indisponibili"
+      ],
+      "promoted": false
+    },
     "7165": {
       "player_id": 7165,
       "name": "Liteta",
@@ -152,7 +152,7 @@
       "multiplier": 0.97,
       "confidence": 0.9,
       "headline": "Liteta: indisponibilità da valutare nell'asta",
-      "summary": "il centrocampista frenato da noie fisiche, da valutare in vista della 17a di campionato.",
+      "summary": "il centrocampista frenato da noie fisiche, da valutare in vista della 17a di campionato contro il Genoa.",
       "sources": [
         "https://www.fantacalcio.it/serie-a/indisponibili"
       ],
@@ -175,6 +175,23 @@
       ],
       "promoted": false
     },
+    "7547": {
+      "player_id": 7547,
+      "name": "Kevin Carlos",
+      "team": "Cagliari",
+      "status": "doubt",
+      "availability": 0.4,
+      "starter": 0.5,
+      "impact_percent": -3.0,
+      "multiplier": 0.97,
+      "confidence": 0.9,
+      "headline": "Kevin Carlos: indisponibilità da valutare nell'asta",
+      "summary": "l'attaccante non convocato contro il Toro nel turno precedente di campionato per un fastidio ai flessori della coscia sinistra, ora a rischio la sua presenza anche nella 17a giornata contro il Genoa. Da valutare.",
+      "sources": [
+        "https://www.fantacalcio.it/serie-a/indisponibili"
+      ],
+      "promoted": false
+    },
     "7127": {
       "player_id": 7127,
       "name": "Addai",
@@ -186,7 +203,7 @@
       "multiplier": 0.76,
       "confidence": 0.9,
       "headline": "Addai: indisponibilità da valutare nell'asta",
-      "summary": "l'esterno offensivo dei lariani KO il 12 dicembre contro il Bologna vittima di un guaio muscolare alla gamba che andrà valutato. Forfait per sabato a Milano contro i rossoneri.",
+      "summary": "l'esterno offensivo dei lariani KO il 12 dicembre contro il Bologna vittima di un guaio muscolare alla gamba, forfait anche nel prossimo turno contro il Lecce. Da valutare in vista della 18a di campionato.",
       "sources": [
         "https://www.fantacalcio.it/serie-a/indisponibili"
       ],
@@ -197,13 +214,13 @@
       "name": "Rodriguez Je.",
       "team": "Como",
       "status": "out",
-      "availability": 0.1,
+      "availability": 0.05,
       "starter": 0.5,
-      "impact_percent": -24.0,
-      "multiplier": 0.76,
+      "impact_percent": -30.0,
+      "multiplier": 0.7,
       "confidence": 0.9,
       "headline": "Rodriguez Je.: indisponibilità da valutare nell'asta",
-      "summary": "Il calciatore si è infortunato in allenamento il 20 ottobre vittima di un problema muscolare al quadricipite alto. Si ipotizza un ritorno in campo dalla fine di dicembre.",
+      "summary": "Il calciatore si è infortunato in allenamento il 20 ottobre vittima di un problema muscolare al quadricipite alto. Si ipotizza un ritorno in campo dall'inizio di gennaio, ma da valutare la convocazione il 3 contro il Lecce.",
       "sources": [
         "https://www.fantacalcio.it/serie-a/indisponibili"
       ],
@@ -231,13 +248,13 @@
       "name": "Pongracic",
       "team": "Fiorentina",
       "status": "out",
-      "availability": 0.1,
+      "availability": 0.05,
       "starter": 0.5,
-      "impact_percent": -24.0,
-      "multiplier": 0.76,
+      "impact_percent": -30.0,
+      "multiplier": 0.7,
       "confidence": 0.9,
       "headline": "Pongracic: indisponibilità da valutare nell'asta",
-      "summary": "il difensore il 15 ottobre contro l'Inter ha rimediato una lesione mio-fasciale a carico del capo lungo del bicipite femorale della coscia destra, rientro dalla fine di dicembre e da valutare la convocazione dalla 17a.",
+      "summary": "il difensore il 15 ottobre contro l'Inter ha rimediato una lesione mio-fasciale a carico del capo lungo del bicipite femorale della coscia destra, rientro dall'inizio di gennaio e da valutare la convocazione nella 17a contro la Lazio.",
       "sources": [
         "https://www.fantacalcio.it/serie-a/indisponibili"
       ],
@@ -265,13 +282,30 @@
       "name": "Parisi",
       "team": "Fiorentina",
       "status": "out",
+      "availability": 0.05,
+      "starter": 0.5,
+      "impact_percent": -30.0,
+      "multiplier": 0.7,
+      "confidence": 0.9,
+      "headline": "Parisi: indisponibilità da valutare nell'asta",
+      "summary": "il cursore di fascia della Viola sta ultimando l'iter di recupero dall'infortunio al legamento crociato al ginocchio, punta a tornare convocabile dall'inizio di gennaio.",
+      "sources": [
+        "https://www.fantacalcio.it/serie-a/indisponibili"
+      ],
+      "promoted": false
+    },
+    "7625": {
+      "player_id": 7625,
+      "name": "Goncalves P.",
+      "team": "Fiorentina",
+      "status": "out",
       "availability": 0.1,
       "starter": 0.5,
       "impact_percent": -24.0,
       "multiplier": 0.76,
       "confidence": 0.9,
-      "headline": "Parisi: indisponibilità da valutare nell'asta",
-      "summary": "il cursore di fascia della Viola sta ultimando l'iter di recupero dall'infortunio al legamento crociato al ginocchio, punta a tornare convocabile dalla fine di dicembre.",
+      "headline": "Goncalves P.: indisponibilità da valutare nell'asta",
+      "summary": "il centrocampista offensivo viola si è fermato il 20 dicembre contro il Bologna al Franchi per un fastidio muscolare alla gamba che andrà valutato. Verso il forfait nella 17a contro la Lazio.",
       "sources": [
         "https://www.fantacalcio.it/serie-a/indisponibili"
       ],
@@ -305,109 +339,7 @@
       "multiplier": 0.7,
       "confidence": 0.9,
       "headline": "Carlos Augusto: indisponibilità da valutare nell'asta",
-      "summary": "il difensore ai box per un lieve risentimento al soleo della gamba destra, recuperabile dall'inizio di gennaio.",
-      "sources": [
-        "https://www.fantacalcio.it/serie-a/indisponibili"
-      ],
-      "promoted": false
-    },
-    "6274": {
-      "player_id": 6274,
-      "name": "Diouf",
-      "team": "Inter",
-      "status": "monitor",
-      "availability": 0.55,
-      "starter": 0.5,
-      "impact_percent": -2.0,
-      "multiplier": 0.98,
-      "confidence": 0.9,
-      "headline": "Diouf: indisponibilità da valutare nell'asta",
-      "summary": "l'esterno dei nerazzurri costretto al cambio contro il Torino il 13 dicembre per un fastidio muscolare alla gamba chelo esclude venerdì sera contro il Lecce. Recuperabile dalla 17a giornata di campionato.",
-      "sources": [
-        "https://www.fantacalcio.it/serie-a/indisponibili"
-      ],
-      "promoted": false
-    },
-    "2194": {
-      "player_id": 2194,
-      "name": "Calhanoglu",
-      "team": "Inter",
-      "status": "out",
-      "availability": 0.1,
-      "starter": 0.5,
-      "impact_percent": -24.0,
-      "multiplier": 0.76,
-      "confidence": 0.9,
-      "headline": "Calhanoglu: indisponibilità da valutare nell'asta",
-      "summary": "il turco il 22 novembre a Bergamo ha ravvisato un risentimento muscolare ai flessori della coscia destra, rientro in campo dalla fine di dicembre.",
-      "sources": [
-        "https://www.fantacalcio.it/serie-a/indisponibili"
-      ],
-      "promoted": false
-    },
-    "152": {
-      "player_id": 152,
-      "name": "Zielinski",
-      "team": "Inter",
-      "status": "out",
-      "availability": 0.1,
-      "starter": 0.5,
-      "impact_percent": -24.0,
-      "multiplier": 0.76,
-      "confidence": 0.9,
-      "headline": "Zielinski: indisponibilità da valutare nell'asta",
-      "summary": "Il polacco il 9 dicembre in Champions League a Dortmund ha ravvisato un nuovo fastidio al piede, tornerà convocabile in campionato dalla fine di dicembre.",
-      "sources": [
-        "https://www.fantacalcio.it/serie-a/indisponibili"
-      ],
-      "promoted": false
-    },
-    "7603": {
-      "player_id": 7603,
-      "name": "Grabara",
-      "team": "Juventus",
-      "status": "monitor",
-      "availability": 0.55,
-      "starter": 0.5,
-      "impact_percent": -2.0,
-      "multiplier": 0.98,
-      "confidence": 0.9,
-      "headline": "Grabara: indisponibilità da valutare nell'asta",
-      "summary": "Il portiere out dal 20 settembre per una lesione al crociato anteriore del ginocchio destro. Operazione chirurgica e lungo stop, rientro da aprile.",
-      "sources": [
-        "https://www.fantacalcio.it/serie-a/indisponibili"
-      ],
-      "promoted": false
-    },
-    "6434": {
-      "player_id": 6434,
-      "name": "Yildiz",
-      "team": "Juventus",
-      "status": "monitor",
-      "availability": 0.55,
-      "starter": 0.5,
-      "impact_percent": -2.0,
-      "multiplier": 0.98,
-      "confidence": 0.9,
-      "headline": "Yildiz: indisponibilità da valutare nell'asta",
-      "summary": "il turco non al meglio per una sindrome influenzale lamentata venerdì, non convocato per sabato sera a Roma. Rientro dalla 17a giornata di campionato.",
-      "sources": [
-        "https://www.fantacalcio.it/serie-a/indisponibili"
-      ],
-      "promoted": false
-    },
-    "827": {
-      "player_id": 827,
-      "name": "Locatelli",
-      "team": "Juventus",
-      "status": "monitor",
-      "availability": 0.55,
-      "starter": 0.5,
-      "impact_percent": -2.0,
-      "multiplier": 0.98,
-      "confidence": 0.9,
-      "headline": "Locatelli: indisponibilità da valutare nell'asta",
-      "summary": "il metronomo del centrocampo bianconero ha rimediato la rottura del menisco esterno del ginocchio. Verrà operato a Lione a stretto giro. Lungo stop e possibilità di rivederlo in campo da fine febbraio.",
+      "summary": "il difensore in ripresa da un lieve risentimento al soleo della gamba destra, recuperabile dall'inizio di gennaio ma da valutare la convocazione già contro il Sassuolo nella 17a giornata.",
       "sources": [
         "https://www.fantacalcio.it/serie-a/indisponibili"
       ],
@@ -430,6 +362,23 @@
       ],
       "promoted": false
     },
+    "827": {
+      "player_id": 827,
+      "name": "Locatelli",
+      "team": "Juventus",
+      "status": "monitor",
+      "availability": 0.55,
+      "starter": 0.5,
+      "impact_percent": -2.0,
+      "multiplier": 0.98,
+      "confidence": 0.9,
+      "headline": "Locatelli: indisponibilità da valutare nell'asta",
+      "summary": "il metronomo del centrocampo bianconero ha rimediato la rottura del menisco esterno del ginocchio. Verrà operato a Lione a stretto giro. Lungo stop e possibilità di rivederlo in campo da inizio marzo.",
+      "sources": [
+        "https://www.fantacalcio.it/serie-a/indisponibili"
+      ],
+      "promoted": false
+    },
     "5562": {
       "player_id": 5562,
       "name": "Thuram K.",
@@ -441,7 +390,24 @@
       "multiplier": 0.7,
       "confidence": 0.9,
       "headline": "Thuram K.: indisponibilità da valutare nell'asta",
-      "summary": "il centrocampista condizionato da una sindrome femoro-rotulea e, dopo un consulto medico a fine agosto, è stato sottoposto il 3 settembre a operazione chirurgica. Lungo stop, rientro in campo da metà gennaio.",
+      "summary": "il centrocampista condizionato da una sindrome femoro-rotulea e, dopo un consulto medico a fine agosto, è stato sottoposto il 3 settembre a operazione chirurgica. Lungo stop, rientro in campo da fine gennaio.",
+      "sources": [
+        "https://www.fantacalcio.it/serie-a/indisponibili"
+      ],
+      "promoted": false
+    },
+    "7603": {
+      "player_id": 7603,
+      "name": "Grabara",
+      "team": "Juventus",
+      "status": "monitor",
+      "availability": 0.55,
+      "starter": 0.5,
+      "impact_percent": -2.0,
+      "multiplier": 0.98,
+      "confidence": 0.9,
+      "headline": "Grabara: indisponibilità da valutare nell'asta",
+      "summary": "Il portiere out dal 20 settembre per una lesione al crociato anteriore del ginocchio destro. Operazione chirurgica e lungo stop, rientro da fine aprile.",
       "sources": [
         "https://www.fantacalcio.it/serie-a/indisponibili"
       ],
@@ -452,13 +418,13 @@
       "name": "Sutalo J.",
       "team": "Lazio",
       "status": "out",
-      "availability": 0.1,
+      "availability": 0.05,
       "starter": 0.5,
-      "impact_percent": -24.0,
-      "multiplier": 0.76,
+      "impact_percent": -30.0,
+      "multiplier": 0.7,
       "confidence": 0.9,
       "headline": "Sutalo J.: indisponibilità da valutare nell'asta",
-      "summary": "il difensore KO l'8 novembre a Napoli vittima di una lesione muscolare di secondo grado al flessore della gamba. Recuperabile dalla fine di dicembre.",
+      "summary": "il difensore KO l'8 novembre a Napoli vittima di una lesione muscolare di secondo grado al flessore della gamba. Recuperabile dall'inizio di gennaio, ma da valutare la convocazione nella trasferta di Firenze.",
       "sources": [
         "https://www.fantacalcio.it/serie-a/indisponibili"
       ],
@@ -475,7 +441,7 @@
       "multiplier": 0.7,
       "confidence": 0.9,
       "headline": "Berisha M.: indisponibilità da valutare nell'asta",
-      "summary": "il centrocampista KO a Napoli il 6 dicembre vittima di una lesione di primo grado del terzo inferiore del retto femorale della gamba destra. Assente nel prossimo turno di campionato, rientro dall'inizio di gennaio.",
+      "summary": "il centrocampista KO a Napoli il 6 dicembre vittima di una lesione di primo grado del terzo inferiore del retto femorale della gamba destra. Rientro dall'inizio di gennaio, ma da valutare la convocazione già per il 3 a Como.",
       "sources": [
         "https://www.fantacalcio.it/serie-a/indisponibili"
       ],
@@ -492,7 +458,7 @@
       "multiplier": 0.97,
       "confidence": 0.9,
       "headline": "Gandelman: indisponibilità da valutare nell'asta",
-      "summary": "Lavoro a parte nei giorni scorsi a Martignano per il centrocampista a causa di un fastidioso mal di schiena, forfait anche per sabato contro l'Inter. Da valutare.",
+      "summary": "Lavoro a parte nei giorni scorsi a Martignano per il centrocampista a causa di un fastidioso mal di schiena, forfait anche nel prossimo turno a Como. Da valutare.",
       "sources": [
         "https://www.fantacalcio.it/serie-a/indisponibili"
       ],
@@ -509,7 +475,7 @@
       "multiplier": 0.7,
       "confidence": 0.9,
       "headline": "Pierotti: indisponibilità da valutare nell'asta",
-      "summary": "l'ala offensiva dei salentini ferma ai box per la frattura composta del malleolo mediale della caviglia destra rimediata nella seconda metà di ottobre, poi operato a inizio novembre. Lungo stop, ipotizziamo un rientro in campo da gennaio.",
+      "summary": "l'ala offensiva dei salentini ferma ai box per la frattura composta del malleolo mediale della caviglia destra rimediata nella seconda metà di ottobre, poi operato a inizio novembre. Lungo stop, ipotizziamo un rientro in campo da fine gennaio.",
       "sources": [
         "https://www.fantacalcio.it/serie-a/indisponibili"
       ],
@@ -532,9 +498,9 @@
       ],
       "promoted": false
     },
-    "2379": {
-      "player_id": 2379,
-      "name": "Rabiot",
+    "2815": {
+      "player_id": 2815,
+      "name": "Terracciano",
       "team": "Milan",
       "status": "out",
       "availability": 0.05,
@@ -542,59 +508,8 @@
       "impact_percent": -30.0,
       "multiplier": 0.7,
       "confidence": 0.9,
-      "headline": "Rabiot: indisponibilità da valutare nell'asta",
-      "summary": "il francese frenato da una lesione del muscolo bicipite femorale della coscia sinistra, nuovi controlli medici previsti prima di Natale. Ipotesi di ritorno in campo dalla prima metà di gennaio.",
-      "sources": [
-        "https://www.fantacalcio.it/serie-a/indisponibili"
-      ],
-      "promoted": false
-    },
-    "4856": {
-      "player_id": 4856,
-      "name": "Chukwueze",
-      "team": "Milan",
-      "status": "monitor",
-      "availability": 0.55,
-      "starter": 0.5,
-      "impact_percent": -2.0,
-      "multiplier": 0.98,
-      "confidence": 0.9,
-      "headline": "Chukwueze: indisponibilità da valutare nell'asta",
-      "summary": "Il nigeriano dal 21 ottobre fermato dalla rottura del tendine del muscolo tensore della fascia lata dell'anca sinistra. Operato il 4 novembre, lungo stop. Ipotesi di rientro in campo da aprile.",
-      "sources": [
-        "https://www.fantacalcio.it/serie-a/indisponibili"
-      ],
-      "promoted": false
-    },
-    "4892": {
-      "player_id": 4892,
-      "name": "Saelemaekers",
-      "team": "Milan",
-      "status": "out",
-      "availability": 0.05,
-      "starter": 0.5,
-      "impact_percent": -30.0,
-      "multiplier": 0.7,
-      "confidence": 0.9,
-      "headline": "Saelemaekers: indisponibilità da valutare nell'asta",
-      "summary": "Il belga fermo da inizio ottobre per un problema alla caviglia destra e operata il 13 ottobre. Stop lungo e lo rivedremo in campo nel 2027 inoltrato (ipotesi da febbraio).",
-      "sources": [
-        "https://www.fantacalcio.it/serie-a/indisponibili"
-      ],
-      "promoted": false
-    },
-    "5273": {
-      "player_id": 5273,
-      "name": "Estupinan",
-      "team": "Milan",
-      "status": "out",
-      "availability": 0.1,
-      "starter": 0.5,
-      "impact_percent": -24.0,
-      "multiplier": 0.76,
-      "confidence": 0.9,
-      "headline": "Estupinan: indisponibilità da valutare nell'asta",
-      "summary": "Il cursore di fascia dei rossoneri si è fermato nell'allenamento del 12 dicembre per un problema fisico che andrà valutato. Assente domenica scorsa a Napoli, a rischio forfait anche per sabato al Meazza contro il Como.",
+      "headline": "Terracciano: indisponibilità da valutare nell'asta",
+      "summary": "il portiere fermo da ottobre per un problema alla spalla, ipotizziamo la possibilità di rivederlo tra i convocati dalla fine di gennaio.",
       "sources": [
         "https://www.fantacalcio.it/serie-a/indisponibili"
       ],
@@ -617,9 +532,43 @@
       ],
       "promoted": false
     },
-    "2815": {
-      "player_id": 2815,
-      "name": "Terracciano",
+    "5833": {
+      "player_id": 5833,
+      "name": "Gila",
+      "team": "Milan",
+      "status": "out",
+      "availability": 0.1,
+      "starter": 0.5,
+      "impact_percent": -24.0,
+      "multiplier": 0.76,
+      "confidence": 0.9,
+      "headline": "Gila: indisponibilità da valutare nell'asta",
+      "summary": "il difensore vittima il 19 dicembre della lussazione della rotula e della rottura completa del tendine rotuleo del ginocchio sinistro nella sfida contro il Como. Operato, lungo stop e stagione finita con anticipo.",
+      "sources": [
+        "https://www.fantacalcio.it/serie-a/indisponibili"
+      ],
+      "promoted": false
+    },
+    "5273": {
+      "player_id": 5273,
+      "name": "Estupinan",
+      "team": "Milan",
+      "status": "out",
+      "availability": 0.1,
+      "starter": 0.5,
+      "impact_percent": -24.0,
+      "multiplier": 0.76,
+      "confidence": 0.9,
+      "headline": "Estupinan: indisponibilità da valutare nell'asta",
+      "summary": "Il cursore di fascia dei rossoneri si è fermato nell'allenamento del 12 dicembre per un problema fisico . Assente contro Como e Napoli, a rischio forfait anche contro il Monza alla ripresa del campionato.",
+      "sources": [
+        "https://www.fantacalcio.it/serie-a/indisponibili"
+      ],
+      "promoted": false
+    },
+    "4892": {
+      "player_id": 4892,
+      "name": "Saelemaekers",
       "team": "Milan",
       "status": "out",
       "availability": 0.05,
@@ -627,8 +576,42 @@
       "impact_percent": -30.0,
       "multiplier": 0.7,
       "confidence": 0.9,
-      "headline": "Terracciano: indisponibilità da valutare nell'asta",
-      "summary": "il portiere fermo da ottobre per un problema alla spalla, possibile rivederlo tra i convocati dal mese di gennaio.",
+      "headline": "Saelemaekers: indisponibilità da valutare nell'asta",
+      "summary": "Il belga fermo da inizio ottobre per un problema alla caviglia destra e operata il 13 ottobre. Stop lungo e lo rivedremo in campo nel 2027 inoltrato (ipotesi da fine febbraio).",
+      "sources": [
+        "https://www.fantacalcio.it/serie-a/indisponibili"
+      ],
+      "promoted": false
+    },
+    "2379": {
+      "player_id": 2379,
+      "name": "Rabiot",
+      "team": "Milan",
+      "status": "out",
+      "availability": 0.05,
+      "starter": 0.5,
+      "impact_percent": -30.0,
+      "multiplier": 0.7,
+      "confidence": 0.9,
+      "headline": "Rabiot: indisponibilità da valutare nell'asta",
+      "summary": "il francese frenato da una lesione del muscolo bicipite femorale della coscia sinistra. Ipotesi di ritorno in campo dalla prima metà di gennaio, ci proverà per il 9 contro la Roma.",
+      "sources": [
+        "https://www.fantacalcio.it/serie-a/indisponibili"
+      ],
+      "promoted": false
+    },
+    "4856": {
+      "player_id": 4856,
+      "name": "Chukwueze",
+      "team": "Milan",
+      "status": "monitor",
+      "availability": 0.55,
+      "starter": 0.5,
+      "impact_percent": -2.0,
+      "multiplier": 0.98,
+      "confidence": 0.9,
+      "headline": "Chukwueze: indisponibilità da valutare nell'asta",
+      "summary": "Il nigeriano dal 21 ottobre fermato dalla rottura del tendine del muscolo tensore della fascia lata dell'anca sinistra. Operato il 4 novembre, lungo stop. Ipotesi di rientro in campo da inizio marzo.",
       "sources": [
         "https://www.fantacalcio.it/serie-a/indisponibili"
       ],
@@ -639,13 +622,13 @@
       "name": "Birindelli",
       "team": "Monza",
       "status": "out",
-      "availability": 0.1,
+      "availability": 0.05,
       "starter": 0.5,
-      "impact_percent": -24.0,
-      "multiplier": 0.76,
+      "impact_percent": -30.0,
+      "multiplier": 0.7,
       "confidence": 0.9,
       "headline": "Birindelli: indisponibilità da valutare nell'asta",
-      "summary": "Non al meglio per un guaio alla caviglia lamentato il 5 dicembre contro il Como. Da valutare i tempi di recupero, ma il suo 2026 è terminato anzitempo.",
+      "summary": "Non al meglio per un guaio alla caviglia lamentato il 5 dicembre contro il Como. Da valutare i tempi di recupero, ipotesi di rientro dalla metà di gennaio.",
       "sources": [
         "https://www.fantacalcio.it/serie-a/indisponibili"
       ],
@@ -662,24 +645,7 @@
       "multiplier": 0.97,
       "confidence": 0.9,
       "headline": "Ngonge: indisponibilità da valutare nell'asta",
-      "summary": "L'attaccante out anche per domenica contro il Venezia per noie fisiche. Da valutare in vista del prossimo turno di campionato.",
-      "sources": [
-        "https://www.fantacalcio.it/serie-a/indisponibili"
-      ],
-      "promoted": false
-    },
-    "572": {
-      "player_id": 572,
-      "name": "Meret",
-      "team": "Napoli",
-      "status": "out",
-      "availability": 0.05,
-      "starter": 0.5,
-      "impact_percent": -30.0,
-      "multiplier": 0.7,
-      "confidence": 0.9,
-      "headline": "Meret: indisponibilità da valutare nell'asta",
-      "summary": "Il portiere KO il 19 novembre in allenamento vittima della frattura della quinta vertebra lombare e ipotizziamo un rientro in campo da fine gennaio.",
+      "summary": "L'attaccante out anche contro il Milan per noie fisiche. Da valutare in vista del prossimo turno di campionato.",
       "sources": [
         "https://www.fantacalcio.it/serie-a/indisponibili"
       ],
@@ -702,9 +668,26 @@
       ],
       "promoted": false
     },
-    "2724": {
-      "player_id": 2724,
-      "name": "Buongiorno",
+    "7162": {
+      "player_id": 7162,
+      "name": "Giovane",
+      "team": "Napoli",
+      "status": "monitor",
+      "availability": 0.55,
+      "starter": 0.5,
+      "impact_percent": -2.0,
+      "multiplier": 0.98,
+      "confidence": 0.9,
+      "headline": "Giovane: indisponibilità da valutare nell'asta",
+      "summary": "L'attaccante KO il 16 dicembre in Coppa Italia vittima di una lesione di alto grado del bicipite femorale destro, rientro in campo da metà febbraio.",
+      "sources": [
+        "https://www.fantacalcio.it/serie-a/indisponibili"
+      ],
+      "promoted": false
+    },
+    "2517": {
+      "player_id": 2517,
+      "name": "De Bruyne",
       "team": "Napoli",
       "status": "out",
       "availability": 0.05,
@@ -712,8 +695,8 @@
       "impact_percent": -30.0,
       "multiplier": 0.7,
       "confidence": 0.9,
-      "headline": "Buongiorno: indisponibilità da valutare nell'asta",
-      "summary": "il difensore operato nella seconda metà di luglio al menisco del ginocchio destro. Sta recuperando lentamente, ipotizziamo possa tornare arruolabile dalla prima metà di gennaio.",
+      "headline": "De Bruyne: indisponibilità da valutare nell'asta",
+      "summary": "il belga condizionato da un fastidio alla caviglia, lavora in personalizzato a Castelvolturno. Da valutare verso la sfida di Parma del 3 gennaio.",
       "sources": [
         "https://www.fantacalcio.it/serie-a/indisponibili"
       ],
@@ -736,35 +719,35 @@
       ],
       "promoted": false
     },
-    "2517": {
-      "player_id": 2517,
-      "name": "De Bruyne",
+    "2724": {
+      "player_id": 2724,
+      "name": "Buongiorno",
       "team": "Napoli",
-      "status": "doubt",
-      "availability": 0.4,
+      "status": "out",
+      "availability": 0.05,
       "starter": 0.5,
-      "impact_percent": -3.0,
-      "multiplier": 0.97,
+      "impact_percent": -30.0,
+      "multiplier": 0.7,
       "confidence": 0.9,
-      "headline": "De Bruyne: indisponibilità da valutare nell'asta",
-      "summary": "il belga condizionato da un fastidio alla caviglia, ancora venerdì ha lavorato in personalizzato a Castelvolturno. Assente per domenica a Bergamo. Da valutare.",
+      "headline": "Buongiorno: indisponibilità da valutare nell'asta",
+      "summary": "il difensore operato nella seconda metà di luglio al menisco del ginocchio destro. Sta recuperando lentamente, ipotizziamo possa tornare arruolabile dalla prima metà di gennaio.",
       "sources": [
         "https://www.fantacalcio.it/serie-a/indisponibili"
       ],
       "promoted": false
     },
-    "7162": {
-      "player_id": 7162,
-      "name": "Giovane",
+    "572": {
+      "player_id": 572,
+      "name": "Meret",
       "team": "Napoli",
-      "status": "monitor",
-      "availability": 0.55,
+      "status": "out",
+      "availability": 0.05,
       "starter": 0.5,
-      "impact_percent": -2.0,
-      "multiplier": 0.98,
+      "impact_percent": -30.0,
+      "multiplier": 0.7,
       "confidence": 0.9,
-      "headline": "Giovane: indisponibilità da valutare nell'asta",
-      "summary": "L'attaccante KO il 16 dicembre in Coppa Italia vittima di una lesione di alto grado del bicipite femorale destro, rientro in campo da metà febbraio.",
+      "headline": "Meret: indisponibilità da valutare nell'asta",
+      "summary": "Il portiere KO il 19 novembre in allenamento vittima della frattura della quinta vertebra lombare e ipotizziamo un rientro in campo da fine gennaio.",
       "sources": [
         "https://www.fantacalcio.it/serie-a/indisponibili"
       ],
@@ -787,18 +770,35 @@
       ],
       "promoted": false
     },
+    "6207": {
+      "player_id": 6207,
+      "name": "Almqvist",
+      "team": "Parma",
+      "status": "out",
+      "availability": 0.05,
+      "starter": 0.5,
+      "impact_percent": -30.0,
+      "multiplier": 0.7,
+      "confidence": 0.9,
+      "headline": "Almqvist: indisponibilità da valutare nell'asta",
+      "summary": "lo svedese KO il 19 dicembre sul campo del Sassuolo vittima di una lesione di basso grado dei muscoli flessori della coscia destra, recuperabile dalla metà di gennaio.",
+      "sources": [
+        "https://www.fantacalcio.it/serie-a/indisponibili"
+      ],
+      "promoted": false
+    },
     "7255": {
       "player_id": 7255,
       "name": "Britschgi",
       "team": "Parma",
-      "status": "doubt",
-      "availability": 0.4,
+      "status": "out",
+      "availability": 0.05,
       "starter": 0.5,
-      "impact_percent": -3.0,
-      "multiplier": 0.97,
+      "impact_percent": -30.0,
+      "multiplier": 0.7,
       "confidence": 0.9,
       "headline": "Britschgi: indisponibilità da valutare nell'asta",
-      "summary": "Il difensore si è fermato nella rifinitura di venerdì pomeriggio per un affaticamento muscolare alla gamba destra e non è stato convocato contro il Sassuolo. Da valutare.",
+      "summary": "Il difensore si è fermato nella rifinitura del 18 dicembre per un affaticamento muscolare alla gamba destra e non è stato convocato contro il Sassuolo. Da valutare in questa sosta in vista della sfida contro il Napoli del 3 gennaio.",
       "sources": [
         "https://www.fantacalcio.it/serie-a/indisponibili"
       ],
@@ -815,75 +815,7 @@
       "multiplier": 0.7,
       "confidence": 0.9,
       "headline": "Molina N.: indisponibilità da valutare nell'asta",
-      "summary": "il cursore di fascia dei giallorossi frenato nel derby del 13 dicembre da una lesione di primo grado al bicipite femorale destro, recuperabile dalla prima metà di gennaio.",
-      "sources": [
-        "https://www.fantacalcio.it/serie-a/indisponibili"
-      ],
-      "promoted": false
-    },
-    "530": {
-      "player_id": 530,
-      "name": "Pellegrini Lo.",
-      "team": "Roma",
-      "status": "out",
-      "availability": 0.1,
-      "starter": 0.5,
-      "impact_percent": -24.0,
-      "multiplier": 0.76,
-      "confidence": 0.9,
-      "headline": "Pellegrini Lo.: indisponibilità da valutare nell'asta",
-      "summary": "Il centrocampista dei giallorossi il 20 ottobre in Champions League ha rimediato una lesione di alto grado in corrispondenza della giunzione muscolo - tendinea distale del muscolo semitendinoso della coscia destra. Stop lungo, ipotizziamo un rientro dalla fine di dicembre.",
-      "sources": [
-        "https://www.fantacalcio.it/serie-a/indisponibili"
-      ],
-      "promoted": false
-    },
-    "2296": {
-      "player_id": 2296,
-      "name": "Mancini",
-      "team": "Roma",
-      "status": "out",
-      "availability": 0.05,
-      "starter": 0.5,
-      "impact_percent": -30.0,
-      "multiplier": 0.7,
-      "confidence": 0.9,
-      "headline": "Mancini: indisponibilità da valutare nell'asta",
-      "summary": "nell'allenamento del 9 dicembre il difensore ha rimediato una lesione di secondo grado del complesso capsulo-legamentoso laterale della caviglia. Rischio operazione, tempi di recupero da valutare (senza operazione potrebbe rivedersi dalla prima metà di gennaio).",
-      "sources": [
-        "https://www.fantacalcio.it/serie-a/indisponibili"
-      ],
-      "promoted": false
-    },
-    "7181": {
-      "player_id": 7181,
-      "name": "Wesley",
-      "team": "Roma",
-      "status": "out",
-      "availability": 0.05,
-      "starter": 0.5,
-      "impact_percent": -30.0,
-      "multiplier": 0.7,
-      "confidence": 0.9,
-      "headline": "Wesley: indisponibilità da valutare nell'asta",
-      "summary": "il brasiliano KO in campionato a Bologna il 5 dicembre vittima di una lesione di grado intermedio del muscolo adduttore lungo della gamba sinistra. Recuperabile dalla prima metà di gennaio.",
-      "sources": [
-        "https://www.fantacalcio.it/serie-a/indisponibili"
-      ],
-      "promoted": false
-    },
-    "6717": {
-      "player_id": 6717,
-      "name": "Konè I.",
-      "team": "Sassuolo",
-      "status": "out",
-      "availability": 0.05,
-      "starter": 0.5,
-      "impact_percent": -30.0,
-      "multiplier": 0.7,
-      "confidence": 0.9,
-      "headline": "Konè I.: indisponibilità da valutare nell'asta",
-      "summary": "il centrocampista canadese vittima a giugno nella gara dei Mondiali di una rottura di tibia e perone. Operato, punta a tornare in campo da inizio gennaio.",
+      "summary": "il cursore di fascia dei giallorossi frenato nel derby del 13 dicembre da una lesione di primo grado al bicipite femorale destro, recuperabile dalla prima metà di gennaio (9 gennaio contro il Milan).",
       "sources": [
         "https://www.fantacalcio.it/serie-a/indisponibili"
       ],
@@ -923,18 +855,35 @@
       ],
       "promoted": false
     },
-    "6219": {
-      "player_id": 6219,
-      "name": "Boloca",
+    "6717": {
+      "player_id": 6717,
+      "name": "Konè I.",
       "team": "Sassuolo",
+      "status": "out",
+      "availability": 0.05,
+      "starter": 0.5,
+      "impact_percent": -30.0,
+      "multiplier": 0.7,
+      "confidence": 0.9,
+      "headline": "Konè I.: indisponibilità da valutare nell'asta",
+      "summary": "il centrocampista canadese vittima a giugno nella gara dei Mondiali di una rottura di tibia e perone. Operato, punta a tornare in campo da inizio gennaio e ora da valutare la convocazione nel prossimo turno contro l'Inter a San Siro.",
+      "sources": [
+        "https://www.fantacalcio.it/serie-a/indisponibili"
+      ],
+      "promoted": false
+    },
+    "5010": {
+      "player_id": 5010,
+      "name": "Ismajli",
+      "team": "Torino",
       "status": "out",
       "availability": 0.1,
       "starter": 0.5,
       "impact_percent": -24.0,
       "multiplier": 0.76,
       "confidence": 0.9,
-      "headline": "Boloca: indisponibilità da valutare nell'asta",
-      "summary": "il centrocampista fuori causa per un problema al ginocchio e fuori causa in questo inizio di campionato. Da valutare rientro da fine dicembre.",
+      "headline": "Ismajli: indisponibilità da valutare nell'asta",
+      "summary": "il difensore costretto al cambio il 20 dicembre contro il Cagliari per noie fisiche che andranno valutate. A rischio forfait nella 17a giornata di campionato contro il Venezia, da valutare.",
       "sources": [
         "https://www.fantacalcio.it/serie-a/indisponibili"
       ],
@@ -944,14 +893,14 @@
       "player_id": 608,
       "name": "Zapata D.",
       "team": "Torino",
-      "status": "doubt",
-      "availability": 0.4,
+      "status": "out",
+      "availability": 0.05,
       "starter": 0.5,
-      "impact_percent": -3.0,
-      "multiplier": 0.97,
+      "impact_percent": -30.0,
+      "multiplier": 0.7,
       "confidence": 0.9,
       "headline": "Zapata D.: indisponibilità da valutare nell'asta",
-      "summary": "Il colombiano non al meglio per un lieve affaticamento muscolare alla gamba lamentato sabato, non convocato poi per domenica in campionato contro il Cagliari. Da valutare.",
+      "summary": "Il colombiano non al meglio per un lieve affaticamento muscolare alla gamba che lo ha costretto a saltare la sfida contro il Cagliari. Da valutare in questa sosta natalizia in vista della ripresa il 2 gennaio contro il Venezia.",
       "sources": [
         "https://www.fantacalcio.it/serie-a/indisponibili"
       ],
@@ -974,6 +923,23 @@
       ],
       "promoted": false
     },
+    "1933": {
+      "player_id": 1933,
+      "name": "Mandragora",
+      "team": "Torino",
+      "status": "out",
+      "availability": 0.05,
+      "starter": 0.5,
+      "impact_percent": -30.0,
+      "multiplier": 0.7,
+      "confidence": 0.9,
+      "headline": "Mandragora: indisponibilità da valutare nell'asta",
+      "summary": "il centrocampista KO contro il Cagliari per un guaio muscolare alla gamba il 20 dicembre dopo aver segnato il gol vittoria. Condizioni da valutare, ma va verso il forfait per il 2 gennaio contro il Venezia.",
+      "sources": [
+        "https://www.fantacalcio.it/serie-a/indisponibili"
+      ],
+      "promoted": false
+    },
     "5637": {
       "player_id": 5637,
       "name": "Davis K.",
@@ -991,35 +957,18 @@
       ],
       "promoted": false
     },
-    "5527": {
-      "player_id": 5527,
-      "name": "Zanoli",
-      "team": "Udinese",
-      "status": "out",
-      "availability": 0.1,
-      "starter": 0.5,
-      "impact_percent": -24.0,
-      "multiplier": 0.76,
-      "confidence": 0.9,
-      "headline": "Zanoli: indisponibilità da valutare nell'asta",
-      "summary": "Il cursore di fascia dei friulani vittima di una lesione all'adduttore sinistro, recuperabile dalla fine di dicembre.",
-      "sources": [
-        "https://www.fantacalcio.it/serie-a/indisponibili"
-      ],
-      "promoted": false
-    },
     "7478": {
       "player_id": 7478,
       "name": "Franjic",
       "team": "Venezia",
       "status": "out",
-      "availability": 0.1,
+      "availability": 0.05,
       "starter": 0.5,
-      "impact_percent": -24.0,
-      "multiplier": 0.76,
+      "impact_percent": -30.0,
+      "multiplier": 0.7,
       "confidence": 0.9,
       "headline": "Franjic: indisponibilità da valutare nell'asta",
-      "summary": "il difensore costretto al cambio a Milano contro i rossoneri a fine agosto per un guaio alla spalla che ha richiesto l'intervento chirurgico. Lungo stop e rientro dalla fine di dicembre.",
+      "summary": "il difensore costretto al cambio a Milano contro i rossoneri a fine agosto per un guaio alla spalla che ha richiesto l'intervento chirurgico. Lungo stop e rientro dall'inizio di gennaio.",
       "sources": [
         "https://www.fantacalcio.it/serie-a/indisponibili"
       ],
@@ -1030,13 +979,13 @@
       "name": "Sverko",
       "team": "Venezia",
       "status": "out",
-      "availability": 0.1,
+      "availability": 0.05,
       "starter": 0.5,
-      "impact_percent": -24.0,
-      "multiplier": 0.76,
+      "impact_percent": -30.0,
+      "multiplier": 0.7,
       "confidence": 0.9,
       "headline": "Sverko: indisponibilità da valutare nell'asta",
-      "summary": "il difensore operato in estate per il perdurare di un problema all'anca e recuperabile dalla fine di dicembre.",
+      "summary": "il difensore operato in estate per il perdurare di un problema all'anca e recuperabile dall'inizio di gennaio.",
       "sources": [
         "https://www.fantacalcio.it/serie-a/indisponibili"
       ],
